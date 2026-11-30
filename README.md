@@ -60,8 +60,8 @@ The original analysis was conducted using Visual Studio Code (VS Code) with Pyth
     * 01_Preprocessing.py
     * 02_Preprocessing2.py
     * 03_Model.py
-  * Supplemental Materials: Background information, references, and educational resources to support completion of the case study.
-  * MODEL_OUTPUT: Reference outputs from the original analysis.
+  * Supplemental Materials: References and 2 educational resources to support completion of the case study.
+  * Output: Reference outputs from the original analysis.
     * forecast_accuracy_summary.csv: Weekly forecast accuracy (MAE and RMSE).
     * influenza_forecast_comparison.png: Historical data and forecast visualization.
     * model_results_summary.txt: Overall model results and performance summary.
@@ -70,7 +70,6 @@ The original analysis was conducted using Visual Studio Code (VS Code) with Pyth
     * seasonal_peak_comparison.png: Seasonal peak prediction visualization.
     * seasonal_peak_results.csv: Peak timing and magnitude errors.
     * weekly_forecast_predictions.csv: Actual vs. predicted weekly positivity.
-  * LICENSE
 
 ## Instructions for Reproducing Results
 
@@ -87,7 +86,6 @@ pip install pandas numpy matplotlib statsmodels
 ### Data Preprocessing
 
 Both the original CDC FluView dataset and the preprocessed datasets are provided in the `Data` folder.
-
 The preprocessing scripts are available in the `Scripts` folder and should be executed in the following order to reproduce the data preparation process:
 
 1. `01_Preprocessing.py`
@@ -120,7 +118,7 @@ The preprocessed Virginia influenza dataset required for modeling is provided in
    - Evaluate forecast accuracy using MAE, RMSE, and seasonal peak timing and magnitude errors.
    - Generate forecast comparison figures, residual diagnostics, and summary results.
 
-6. **Review the generated results**, including forecast predictions, performance metrics, figures, and summary files. Reference outputs from the original analysis are provided in the `MODEL_OUTPUT` folder for comparison.
+6. **Review the generated results**, including forecast predictions, performance metrics, figures, and summary files. Reference outputs from the original analysis are provided in the `Output` folder for comparison.
 
 7. **Interpret your findings** and use the assignment rubric to guide the development of your final analysis and public health recommendation.
 
