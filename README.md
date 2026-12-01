@@ -122,8 +122,7 @@ The preprocessed Virginia influenza dataset required for modeling is provided in
    - Evaluate forecast accuracy using MAE, RMSE, and seasonal peak timing and magnitude errors.
    - Generate forecast comparison figures, residual diagnostics, and summary results.
   
-     > [!NOTE]
-     > The modeling script takes approximately 2–5 minutes to run, depending on your computer. All generated results and visualizations are saved to the `Output/` folder. Running the script will overwrite existing output files with matching filenames.
+     > [Note] The modeling script takes approximately 2–5 minutes to run, depending on your computer. All generated results and visualizations are saved to the `Output/` folder. Running the script will overwrite existing output files with matching filenames.
 6. **Review the generated results**, including forecast predictions, performance metrics, figures, and summary files. Reference outputs from the original analysis are provided in the `Output` folder for comparison.
 
 7. **Interpret your findings** and use the assignment rubric to guide the development of your final analysis and public health recommendation.
