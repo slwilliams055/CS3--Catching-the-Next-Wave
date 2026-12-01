@@ -58,13 +58,6 @@ When interpreting your results, remember that influenza test positivity is an in
 
 The following visualizations are provided to help you explore historical influenza activity in Virginia before conducting the forecasting analysis.
 
-As you examine these plots, consider the following questions:
-
-- What seasonal patterns can you identify in influenza activity?
-- How do the timing and magnitude of influenza peaks vary across seasons?
-- How might these patterns influence the accuracy of future forecasts?
-- Why might a seasonal time-series model be appropriate for this dataset?
-
 <img width="708" height="291" alt="Exploratory influenza data visualization 1" src="https://github.com/user-attachments/assets/7503dc53-e4f1-4e88-b67b-02d2d2f5f295" />
 
 <img width="690" height="279" alt="Exploratory influenza data visualization 2" src="https://github.com/user-attachments/assets/e4976c54-33e6-4a7d-8c66-70f4087d7187" />
