@@ -1,7 +1,7 @@
 
 # Finalizes the cleaned Virginia CDC FluView dataset by removing columns
 # that are unnecessary for time-series modeling.
-# This script should be run after the first preprocessing script (clean_data.py).
+# This script should be run after the first preprocessing script (01_Preprocessing.py).
 #
 # Input: Data/VirginiaFlu_cleaned.csv (output from first preprocessing script)
 # Output: Data/VirginiaFlu.csv (final dataset for SARIMA modeling)
