@@ -36,7 +36,7 @@ The dataset contains publicly available, aggregated influenza surveillance data 
 
 When interpreting your results, remember that influenza test positivity is an indicator of influenza activity, not a direct measure of influenza prevalence or healthcare resource demand.
 
-## Data Dictionary (VirginiaFlu.csv)
+## Data Dictionary: VirginiaFlu.csv
 
 | Variable | Data Type | Description | Considerations |
 |---|---|---|---|
