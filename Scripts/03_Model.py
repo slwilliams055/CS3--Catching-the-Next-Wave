@@ -17,7 +17,7 @@
 #         evaluation summaries, and diagnostic figures)
 #
 # Required libraries: pandas, numpy, matplotlib, statsmodels
-# Run from the repository root: python 03_Model.py
+# Run from the repository root: python Scripts/03_Model.py
 # **Expected Runtime**: ~2-5 min
 
 import warnings
