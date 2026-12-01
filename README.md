@@ -48,9 +48,6 @@ The original analysis was conducted using Visual Studio Code (VS Code) with Pyth
 ## Map of Documentation
 
 * Case Study Repository
-  * README.md
-  * Hook.pdf: Introduction to the case study scenario and objectives.
-  * Rubric.pdf: Assignment requirements and expected deliverables.
   * Data: Original and preprocessed datasets used for analysis.
     * README.md: Documentation describing the dataset.
     * ICL_NREVSS_Clinical_Labs.csv: Original data obtained from CDC FluView with filters for Virginia and seasons 2016–17 through 2025–26.
@@ -61,6 +58,10 @@ The original analysis was conducted using Visual Studio Code (VS Code) with Pyth
     * 02_Preprocessing2.py
     * 03_Model.py
   * Supplemental Materials: References and 2 educational resources to support completion of the case study.
+    * Flu.CDC.pdf
+    * README.md
+    * References.md
+    * Sarima.GeeksForGeeks.pdf
   * Output: Reference outputs from the original analysis.
     * forecast_accuracy_summary.csv: Weekly forecast accuracy (MAE and RMSE).
     * influenza_forecast_comparison.png: Historical data and forecast visualization.
@@ -70,6 +71,9 @@ The original analysis was conducted using Visual Studio Code (VS Code) with Pyth
     * seasonal_peak_comparison.png: Seasonal peak prediction visualization.
     * seasonal_peak_results.csv: Peak timing and magnitude errors.
     * weekly_forecast_predictions.csv: Actual vs. predicted weekly positivity.
+  * README.md
+  * Hook.pdf: Introduction to the case study scenario and objectives.
+  * Rubric.pdf: Assignment requirements and expected deliverables.
 
 ## Instructions for Reproducing Results
 
