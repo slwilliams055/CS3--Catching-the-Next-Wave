@@ -86,12 +86,16 @@ pip install pandas numpy matplotlib statsmodels
 ### Data Preprocessing
 
 Both the original CDC FluView dataset and the preprocessed datasets are provided in the `Data` folder.
-The preprocessing scripts are available in the `Scripts` folder and should be executed in the following order to reproduce the data preparation process:
+To reproduce the data preparation process from the original dataset, run the following commands in order from the repository's root directory:
 
-1. `01_Preprocessing.py`
-2. `02_Preprocessing2.py`
+```bash
+python Scripts/01_Preprocessing.py
+python Scripts/02_Preprocessing2.py
+```
 
-Review these scripts to understand how the original influenza surveillance data was prepared for time-series modeling.
+The first script generates `Data/VirginiaFlu_cleaned.csv`, and the second script generates `Data/VirginiaFlu.csv`.
+
+Review these scripts to understand how the original influenza surveillance data was prepared for time-series modeling. Running these scripts is optional because the final preprocessed dataset is already provided.
 
 ### Reproduce Final Results
 
