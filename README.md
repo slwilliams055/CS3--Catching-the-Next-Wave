@@ -86,7 +86,7 @@ pip install pandas numpy matplotlib statsmodels
 ### Data Preprocessing
 
 Both the original CDC FluView dataset and the preprocessed datasets are provided in the `Data` folder.
-To reproduce the data preparation process from the original dataset, run the following commands in order from the repository's root directory:
+To reproduce the data preparation process from the original dataset `ICL_NREVSS_Clinical_Labs.csv`, run the following commands in order from the repository's root directory:
 
 ```bash
 python Scripts/01_Preprocessing.py
