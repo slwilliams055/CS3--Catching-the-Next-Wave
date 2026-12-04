@@ -10,7 +10,7 @@ The primary variable of interest for this case study is `percent_positive`, whic
 
 ## Data Source and Provenance
 
-The original dataset was downloaded directly from the CDC FluView Interactive Dashboard by selecting Virginia as the geographic region and filtering for the 2016–2017 through 2025–2026 influenza seasons [3].
+The original dataset was downloaded directly from the CDC FluView Interactive Dashboard by selecting Virginia as the geographic region and filtering for the 2016–2017 through 2025–2026 influenza seasons.
 
 Preprocessing involved removing redundant geographic variables, standardizing column names, and creating time-related variables to support chronological indexing and seasonal comparisons. The original influenza testing counts and positivity values were retained without modification.
 
@@ -28,7 +28,7 @@ The original and preprocessed datasets are provided in this folder. The preproce
 
 ## License
 
-The dataset is publicly available through the CDC. CDC-produced data are generally considered public domain and may be reused and redistributed with appropriate attribution. The CDC is credited as the original data source, and its use in this case study does not imply CDC endorsement [3].
+The dataset is publicly available through the CDC. CDC-produced data are generally considered public domain and may be reused and redistributed with appropriate attribution. The CDC is credited as the original data source, and its use in this case study does not imply CDC endorsement.
 
 ## Ethical Considerations and Data Limitations
 
